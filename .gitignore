@@ -1,0 +1,44 @@
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*.pyd
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.venv-*/
+
+# Environment variables and API keys
+.env
+.env.*
+!.env.example
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Generated vector database
+vector_store/*
+!vector_store/.gitkeep
+
+# Uploaded documents
+documents/*
+!documents/sample_policy.txt
+!documents/.gitkeep
+
+# Logs and temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
+
+# Build and distribution files
+build/
+dist/
